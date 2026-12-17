@@ -14,17 +14,18 @@ Fix **dns server not responding** on Windows 10/11. This page includes a **direc
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://fxpkmmtfzoi.valmorin.top/)** |
+| **Direct link** | **[Link](https://yhntvpdeodo.diatfuna.com/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://fxpkmmtfzoi.valmorin.top/)** in your browser
+1. Open **[Install](https://yhntvpdeodo.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
+
 
 ## About
 
